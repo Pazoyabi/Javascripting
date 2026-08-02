@@ -1,7 +1,13 @@
 package Modding;
 
-public class Main {
+public class Main  {   
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        int points;
+        points = 100;
+        int x = -69;
+
+        System.out.println(points);
+        System.out.println(x);
     }
+
 }
